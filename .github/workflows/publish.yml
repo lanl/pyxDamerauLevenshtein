@@ -38,7 +38,7 @@ jobs:
 
       # remaining cibuildwheel configuration lives in [tool.cibuildwheel] in pyproject.toml
       - name: Build wheels
-        uses: pypa/cibuildwheel@v4.3
+        uses: pypa/cibuildwheel@v4.4
         env:
           CIBW_BUILD: ${{ matrix.python }}-${{ matrix.buildplat[1] }}
 
